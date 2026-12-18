@@ -27,7 +27,7 @@ The coach is blunt but bounded: it never diagnoses or gives medical advice, a cr
 Clone the skill into your Hermes skills directory:
 
 ```bash
-git clone https://github.com/omxhub/life-os-skill.git ~/.hermes/skills/life-os-protocol
+git clone https://github.com/oatzsa/life-os-skill.git ~/.hermes/skills/life-os-protocol
 ```
 
 *(Optional)* Install the 6 daily autopilot interrupts with one command — they run at `11:00`, `13:30`, `15:15`, `17:00`, `19:30`, and `21:00` **in your timezone**:
@@ -55,7 +55,7 @@ Copy `SKILL.md` into your agent's skills or rules directory:
 Or clone directly into your preferred skills folder:
 
 ```bash
-git clone https://github.com/omxhub/life-os-skill.git ~/.claude/skills/life-os-protocol
+git clone https://github.com/oatzsa/life-os-skill.git ~/.claude/skills/life-os-protocol
 ```
 
 ### 3. ChatGPT / Claude Web / Grok / Gemini
@@ -97,7 +97,7 @@ MIT License — © 2026 omxhub. See [LICENSE](LICENSE).
 </div>
 
 ```bash
-git clone https://github.com/omxhub/life-os-skill.git ~/.hermes/skills/life-os-protocol
+git clone https://github.com/oatzsa/life-os-skill.git ~/.hermes/skills/life-os-protocol
 ```
 
 <div dir="rtl">
@@ -137,7 +137,7 @@ $env:LIFE_OS_TZ="Asia/Riyadh"; $env:LIFE_OS_DELIVER="telegram"; .\scripts\instal
 </div>
 
 ```bash
-git clone https://github.com/omxhub/life-os-skill.git ~/.claude/skills/life-os-protocol
+git clone https://github.com/oatzsa/life-os-skill.git ~/.claude/skills/life-os-protocol
 ```
 
 <div dir="rtl">
