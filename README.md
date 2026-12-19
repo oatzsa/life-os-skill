@@ -59,7 +59,7 @@ git clone https://github.com/oatzsa/life-os-skill.git ~/.claude/skills/life-os-p
 ```
 
 ### 3. ChatGPT / Claude Web / Grok / Gemini
-1. Open the raw [`SKILL.md`](https://raw.githubusercontent.com/omxhub/life-os-skill/main/SKILL.md) file and copy its entire contents.
+1. Open the raw [`SKILL.md`](https://raw.githubusercontent.com/oatzsa/life-os-skill/main/SKILL.md) file and copy its entire contents.
 2. Paste it into a new chat (or custom instructions / Gem / Project knowledge).
 3. Send `"Start"` (or `"ابدأ"`, `"Comenzar"`, etc.) in your preferred language.
 
@@ -143,7 +143,7 @@ git clone https://github.com/oatzsa/life-os-skill.git ~/.claude/skills/life-os-p
 <div dir="rtl">
 
 ### 3. ChatGPT / Claude Web / Grok / Gemini
-1. افتح ملف [`SKILL.md`](https://raw.githubusercontent.com/omxhub/life-os-skill/main/SKILL.md) بصيغة Raw وانسخ محتواه بالكامل.
+1. افتح ملف [`SKILL.md`](https://raw.githubusercontent.com/oatzsa/life-os-skill/main/SKILL.md) بصيغة Raw وانسخ محتواه بالكامل.
 2. الصقه في محادثة جديدة (أو في التعليمات المخصصة / Gem / Project knowledge).
 3. أرسل `"ابدأ"` (أو `"Start"` بأي لغة تفضلها).
 
