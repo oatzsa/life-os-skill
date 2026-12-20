@@ -65,7 +65,7 @@ git clone https://github.com/oatzsa/life-os-skill.git ~/.claude/skills/life-os-p
 
 ## License
 
-MIT License — © 2026 omxhub. See [LICENSE](LICENSE).
+MIT License — © 2026 OATZ. See [LICENSE](LICENSE).
 
 ---
 
@@ -149,6 +149,6 @@ git clone https://github.com/oatzsa/life-os-skill.git ~/.claude/skills/life-os-p
 
 ## الترخيص
 
-رخصة MIT — © 2026 omxhub. راجع ملف [LICENSE](LICENSE).
+رخصة MIT — © 2026 OATZ. راجع ملف [LICENSE](LICENSE).
 
 </div>

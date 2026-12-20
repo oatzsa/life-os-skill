@@ -2,7 +2,7 @@
 name: life-os-protocol
 description: Run a 1-day life reset, 15-min audit, or autopilot check-in.
 version: 1.1.0
-author: omxhub
+author: oatzsa
 license: MIT
 tags: [productivity, life-os, identity, rpg, coaching, multilingual]
 ---
