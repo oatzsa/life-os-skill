@@ -5,6 +5,10 @@
 # and are created with `hermes cron create`. On Windows use
 # `scripts/install-cron.ps1` instead.
 #
+# These jobs repeat daily until paused or removed. Before installing on a
+# user's behalf, get their explicit approval for the schedule and duration,
+# including that the jobs will run daily until paused or removed.
+#
 # Every job force-loads the skill with `--skill life-os-protocol`, so the
 # question comes from the skill bank (and in the user's language) rather than
 # from a hardcoded string.
@@ -40,4 +44,4 @@ jobs:
   - name: life-os-interrupt-2100
     schedule: "0 21 * * *"
     skill: life-os-protocol
-    prompt: "Life OS Autopilot Check-In (2 minutes): ask the 21:00 interrupt question from the skill bank in the user's language, then recap where they felt most alive and most dead today."
+    prompt: "Life OS Autopilot Check-In (2 minutes): send only the 21:00 question from the skill bank in the user's configured language. Summarize where the user felt most alive and most dead today only after they reply in chat."
