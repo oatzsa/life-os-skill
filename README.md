@@ -30,15 +30,17 @@ Clone the skill into your Hermes skills directory:
 git clone https://github.com/oatzsa/life-os-skill.git ~/.hermes/skills/life-os-protocol
 ```
 
-*(Optional)* Install the 6 daily autopilot interrupts with one command — they run at `11:00`, `13:30`, `15:15`, `17:00`, `19:30`, and `21:00` **in your timezone**:
+*(Optional)* Install the 6 daily autopilot interrupts at `11:00`, `13:30`, `15:15`, `17:00`, `19:30`, and `21:00` **in your timezone**. Keep the Hermes Gateway running to execute the jobs. The jobs repeat daily until paused or removed.
 
 ```bash
 # macOS / Linux / git-bash
-LIFE_OS_TZ=Asia/Riyadh LIFE_OS_DELIVER=telegram ./scripts/install-cron.sh
+cd ~/.hermes/skills/life-os-protocol
+LIFE_OS_TZ=Asia/Riyadh LIFE_OS_DELIVER=telegram bash ./scripts/install-cron.sh
 ```
 
 ```powershell
 # Windows PowerShell
+Set-Location ~/.hermes/skills/life-os-protocol
 $env:LIFE_OS_TZ="Asia/Riyadh"; $env:LIFE_OS_DELIVER="telegram"; .\scripts\install-cron.ps1
 ```
 
@@ -50,7 +52,7 @@ Copy `SKILL.md` into your agent's skills or rules directory:
 
 - **Claude Code:** `~/.claude/skills/life-os-protocol/SKILL.md` (or `.claude/skills/life-os-protocol/SKILL.md` in a project)
 - **Cursor:** `.cursor/skills/life-os-protocol/SKILL.md` (or `.cursor/rules/`)
-- **Codex:** `~/.codex/skills/life-os-protocol/SKILL.md`
+- **Codex:** `~/.agents/skills/life-os-protocol/SKILL.md`
 
 Or clone directly into your preferred skills folder:
 
@@ -102,17 +104,19 @@ git clone https://github.com/oatzsa/life-os-skill.git ~/.hermes/skills/life-os-p
 
 <div dir="rtl">
 
-*(اختياري)* ثبّت مهام التنبيه اليومية الست بأمر واحد — تعمل عند `11:00`، `13:30`، `15:15`، `17:00`، `19:30`، و`21:00` **بتوقيتك المحلي** لا بتوقيت السيرفر:
+*(اختياري)* ثبّت مهام التنبيه اليومية الست عند `11:00`، `13:30`، `15:15`، `17:00`، `19:30`، و`21:00` **بتوقيتك المحلي**. لازم يكون Hermes Gateway شغّال عشان تنفّذ المهام. تتكرر التنبيهات يوميًا لين توقفها مؤقتًا أو تحذفها.
 
 </div>
 
 ```bash
 # macOS / Linux / git-bash
-LIFE_OS_TZ=Asia/Riyadh LIFE_OS_DELIVER=telegram ./scripts/install-cron.sh
+cd ~/.hermes/skills/life-os-protocol
+LIFE_OS_TZ=Asia/Riyadh LIFE_OS_DELIVER=telegram bash ./scripts/install-cron.sh
 ```
 
 ```powershell
 # Windows PowerShell
+Set-Location ~/.hermes/skills/life-os-protocol
 $env:LIFE_OS_TZ="Asia/Riyadh"; $env:LIFE_OS_DELIVER="telegram"; .\scripts\install-cron.ps1
 ```
 
@@ -130,7 +134,7 @@ $env:LIFE_OS_TZ="Asia/Riyadh"; $env:LIFE_OS_DELIVER="telegram"; .\scripts\instal
 
 - **Claude Code:** `~/.claude/skills/life-os-protocol/SKILL.md` (أو `.claude/skills/life-os-protocol/SKILL.md` داخل المشروع)
 - **Cursor:** `.cursor/skills/life-os-protocol/SKILL.md` (أو `.cursor/rules/`)
-- **Codex:** `~/.codex/skills/life-os-protocol/SKILL.md`
+- **Codex:** `~/.agents/skills/life-os-protocol/SKILL.md`
 
 أو استنسخ المستودع مباشرةً إلى مجلد المهارات المفضل لديك:
 
